@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "3.9.27",
-  "sha256": "c69301aabf8363a6cd9f036914242a5529fd3cf7b3e26112812c765f0bd2f2d8",
+  "versionCode": 71,
+  "versionName": "3.9.28",
+  "sha256": "fe3bd31aecd9a676257bdd868c8969215425c8d1cbe940add545a8afa565d2af",
   "size": 1897360,
-  "notes": "Radio tiles: Slate tries every way this radio accepts turning the dial, remembers the one that works, and seeks toward the station if none do.",
-  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/cc3cf76f9869618fd0c14cbd0dddeaaad667b57f/update/Slate.apk"
+  "notes": "Radio tiles tune instantly again. If the radio has gone to sleep, Slate wakes it the way choosing the radio does, so tiles and seek keep working.",
+  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/968fef023fae0edcc0dcc6e819d22ff92b42d45a/update/Slate.apk"
 }
