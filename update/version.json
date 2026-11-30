@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "3.9.25",
-  "sha256": "f276136366c1f2a26b057a89ca6c77264f5c9b9c8f9bfa84ce5e9ca6696d2878",
+  "versionCode": 69,
+  "versionName": "3.9.26",
+  "sha256": "17b64dca7ef638ce1bc9917b0dca68a4e22e0dd45ddb5181cf005f5c97bff478",
   "size": 1893264,
-  "notes": "Service records save to GitHub after every change once connected (Maintenance options, Connect GitHub), and Restore From GitHub brings them back.",
-  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/5bdcdae3f75cdb11948a9a574ef52d8271d06999/update/Slate.apk"
+  "notes": "Radio tiles and next / previous tune reliably: this radio ignores the direct tune command, so Slate turns the dial step by step and shows Tuning while it does.",
+  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/dccf2ccb3ec3153dce201144d122ec1faebac607/update/Slate.apk"
 }
