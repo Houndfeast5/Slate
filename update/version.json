@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "3.9.24",
-  "sha256": "767df5e703ada3ba82bfd894a142265aadee2a7e86fc71ab0eafae56a064ec6b",
-  "size": 1889168,
-  "notes": "Gauges page: bigger numbers, labels and captions, thicker range bars and tach, for easier reading at a glance.",
-  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/3b9a156f12de71c00ecfb18207df0b5932c814be/update/Slate.apk"
+  "versionCode": 68,
+  "versionName": "3.9.25",
+  "sha256": "f276136366c1f2a26b057a89ca6c77264f5c9b9c8f9bfa84ce5e9ca6696d2878",
+  "size": 1893264,
+  "notes": "Service records save to GitHub after every change once connected (Maintenance options, Connect GitHub), and Restore From GitHub brings them back.",
+  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/5bdcdae3f75cdb11948a9a574ef52d8271d06999/update/Slate.apk"
 }
