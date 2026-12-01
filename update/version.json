@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "3.9.30",
-  "sha256": "52921d19d430e2937f80df3cff22d34d607f182b85cd9860196e2d1cf5ac3cec",
-  "size": 1897360,
-  "notes": "Connecting GitHub works even without internet at that moment: Slate keeps the key and connects as soon as it's online.",
-  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/ef54cf25dede394589edc63631c2027fbfc00c01/update/Slate.apk"
+  "versionCode": 74,
+  "versionName": "3.9.31",
+  "sha256": "4a210f07f6ee6d4f788cfc874b454bb993bad7088b99fe4cdb3d1faaca8913e8",
+  "size": 1901456,
+  "notes": "Copy to USB Drive saves to Slate/Maintenance at the top of the drive, next to Slate.apk. Android asks you to pick the drive once.",
+  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/f995c852ffd80db211ea2903eba0d3ebc71d2c8b/update/Slate.apk"
 }
