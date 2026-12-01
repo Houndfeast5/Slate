@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "3.9.29",
-  "sha256": "714c716e85bdb4dc2055dd8e40e5c1d6dcc707e5402fdb77ce183d80efa4b952",
+  "versionCode": 73,
+  "versionName": "3.9.30",
+  "sha256": "52921d19d430e2937f80df3cff22d34d607f182b85cd9860196e2d1cf5ac3cec",
   "size": 1897360,
-  "notes": "Backups (head unit and GitHub) now include your radio Stations, and Slate saves every 5 minutes whenever anything changed. Restore brings the stations back too. The head unit keeps two weeks of daily copies.",
-  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/cbb6a0863d94a337890428dc0953bf2670bf5214/update/Slate.apk"
+  "notes": "Connecting GitHub works even without internet at that moment: Slate keeps the key and connects as soon as it's online.",
+  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/ef54cf25dede394589edc63631c2027fbfc00c01/update/Slate.apk"
 }
