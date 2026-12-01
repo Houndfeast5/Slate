@@ -1,0 +1,165 @@
+{
+  "app": "Slate",
+  "format": 1,
+  "savedAt": 1796083261690,
+  "truck": "1998 Toyota 4Runner SR5, 3.4 V6, 5 speed",
+  "prefs": {
+    "odo_cmi": 23335185,
+    "odo_set_at": 1795029917336,
+    "odo_tracked_cmi": 10185,
+    "maint_setup_at": 1795029917336,
+    "maint_setup_miles": 233250
+  },
+  "items": [
+    {
+      "id": "oil",
+      "miles": 5000,
+      "months": 6,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": [
+        [
+          231110,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "rotate",
+      "miles": 7500,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": [
+        [
+          232000,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "air",
+      "miles": 30000,
+      "months": 36,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "mtf",
+      "miles": 30000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "rdiff",
+      "miles": 30000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "fdiff",
+      "miles": 30000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "tcase",
+      "miles": 30000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "grease",
+      "miles": 15000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "hubs",
+      "miles": 30000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "brake",
+      "miles": 30000,
+      "months": 24,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "coolant",
+      "miles": 30000,
+      "months": 24,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "plugs",
+      "miles": 60000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "belts",
+      "miles": 60000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "valves",
+      "miles": 60000,
+      "months": 0,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    },
+    {
+      "id": "tbelt",
+      "miles": 90000,
+      "months": 72,
+      "baseMiles": 233250,
+      "baseAt": 1795029917337,
+      "enabled": true,
+      "log": []
+    }
+  ],
+  "radio": {
+    "presets": "8810,10050,9970,9890,9970,0",
+    "names": {},
+    "genres": {}
+  }
+}
