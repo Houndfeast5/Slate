@@ -1,12 +1,12 @@
 {
   "app": "Slate",
   "format": 1,
-  "savedAt": 1796853733150,
+  "savedAt": 1796944194554,
   "truck": "1998 Toyota 4Runner SR5, 3.4 V6, 5 speed",
   "prefs": {
-    "odo_cmi": 23341007,
+    "odo_cmi": 23342007,
     "odo_set_at": 1795029917336,
-    "odo_tracked_cmi": 16007,
+    "odo_tracked_cmi": 17007,
     "maint_setup_at": 1795029917336,
     "maint_setup_miles": 233250
   },
