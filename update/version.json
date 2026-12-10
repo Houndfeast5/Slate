@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "3.9.31",
-  "sha256": "4a210f07f6ee6d4f788cfc874b454bb993bad7088b99fe4cdb3d1faaca8913e8",
+  "versionCode": 75,
+  "versionName": "3.9.32",
+  "sha256": "b8db1b16d0848f5b8fe549fe3ea5c79661e6999546dd1419fa54fefe55488719",
   "size": 1901456,
-  "notes": "Copy to USB Drive saves to Slate/Maintenance at the top of the drive, next to Slate.apk. Android asks you to pick the drive once.",
-  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/f995c852ffd80db211ea2903eba0d3ebc71d2c8b/update/Slate.apk"
+  "notes": "Bluetooth: Play works again after pausing.",
+  "apk": "https://raw.githubusercontent.com/Houndfeast5/Slate/b5837b501a5b58174cc628e9ef88a1ad87ccdf12/update/Slate.apk"
 }
